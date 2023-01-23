@@ -88,8 +88,6 @@ LINK TO SWEBOKWIKI IS : https://www.sebokwiki.org/wiki/Business_or_Mission_Analy
 
 # My Business Analysis
 
-To prepare and create the BRS, I introduced my role to the team and proceeded to ask questions about the system. Asking if it will be a new system or a changing system in the future. 
-
 To prepare and create the BRS, it is best to introduce yourself and role to the team. And to ask all types of question to better understand both the team and system. From here, I reviewed the enterprise mission and vision to fully understand them. Then identify the future evolution of the strategy 
 such as current state, current social, technological, political, and legal factors. As well evaluate the solution space which include the main stakeholders, use cases, modifications and much more. Through the process of creating the BRS I had to evaluate the set of alternatives and see which is the best one. Lastly, getting feedback and applying it is important. Which is a great ability that I have. Since I can easily adjust to new changes and apply it to the system, to better further the system as whole.
 
