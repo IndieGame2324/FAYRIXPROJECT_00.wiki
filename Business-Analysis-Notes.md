@@ -10,3 +10,5 @@ DESCRIPTION
 
 DESCRIPTION 
 
+LINK TO BUSINESS ANALYSIS PAGE : 
+https://github.com/IndieGame2324/Intro00project/wiki/Business-Analysis-Notes
