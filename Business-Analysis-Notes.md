@@ -94,3 +94,4 @@ To prepare and create the BRS, it is best to introduce yourself and role to the 
 such as current state, current social, technological, political, and legal factors. As well evaluate the solution space which include the main stakeholders, use cases, modifications and much more. Through the process of creating the BRS I had to evaluate the set of alternatives and see which is the best one. Lastly, getting feedback and applying it is important. Which is a great ability that I have. Since I can easily adjust to new changes and apply it to the system, to better further the system as whole.
 
 LINK TO BUSINESS ANALYSIS PAGE : https://github.com/IndieGame2324/Intro00project/wiki/Business-Analysis-Notes
+LINK TO BEING A BETTER BUSINESS ANALYSIS : https://www.bridging-the-gap.com/business-analysis-process/
