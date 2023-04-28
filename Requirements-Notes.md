@@ -17,3 +17,35 @@ The following considerations shall be accounted when writing textual requirement
 
 CITATION: [29148-2018 5.2.7](https://www.iso.org/standard/72089.html)
 ## Requirements Attributes
+Well-formed requirements should have descriptive attributes defined to help in understanding and managing the requirements. Which is great in supporting requirements analysis and important examples of requirements attributes include: identification, stakeholder priority, dependency, risk, source, rationale, difficulty, and type. Then examples of requirements type attribute can include: functional, performance, interface, design constraints, process requirements, and non-functional (sub: quality requirements and human factor requirements).
+
+CITATION: [29148-2018 5.2.8](https://www.iso.org/standard/72089.html)
+# Sample Requirement Statement 
+EXAMPLE : THE WEBSITE SHALL PROVIDE AN OPTION TO SWITCH BETWEEN COLOR CONTRAST(3 OPTIONS) OF THE INTERFACE. 
+## Characteristics of This Individual Requirement
+Necessary: The requirement provides a functionality to switch between color contrast of the website. 
+
+Implementation Free: The requirement is within scope and is functionality. Not a unnecessary constraint or not how the requirement should be met. 
+
+Unambiguous: The requirement is clearly defined and the only options in a color contrast are invert color, light contrast, and dark contrast. 
+
+Consistent: The requirement is free of conflicts with other requirements. 
+
+Complete: The requirement needs no further amplification because it is measurable and describes the functionality. 
+
+Singular: The requirement statement only defines one requirement or one feature of the toolbox. 
+
+Feasible: The requirement is feasible in terms of cost, schedule, and technology. 
+
+Traceable: The requirement is traceable in both upwards and downwards. As it is traceable back to the source and states what the stakeholder wants.
+
+Verifiable: The requirement can be measurable and demonstrated. Such evidence can be collected in unit testing to prove that the system can satisfy the specified requirement. 
+## Requirements Language Criteria 
+The requirement is clearly stated without being open-ended or incomplete references. As well state "what" is needed and not "how" for the system=of-interest. As well free of vague pronouns, ambiguous adjectives, and subjective language.  
+## Requirements Attributes 
+Identification: This requirement unique identifier is "COLOR CONTRAST (3 OPTIONS)-1". Since there can only be three changes to the interface which include: invert, light, and dark contrast.
+
+Stakeholder Priority: This requirement has a priority of "4/5" because of the impact to color blind individuals.
+
+Type: The requirement is a functional requirement because it describes one of the function that the website is to execute. And is a product requirement due to the fact that it is a need for the website. 
+
