@@ -16,4 +16,14 @@ The primary stakeholder for Fayrix would be its clients. The clients influence i
 5. [Concept of Operations ](https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FConcept_of_operations&sa=D&sntz=1&usg=AOvVaw3bY4xnZqTE6SEIv5vivKb3)
 # 3. Business Management Requirements 
 ## 3.1 Business Environment 
+It's internal environment can include employees, management, resources and its system. These are factors within the Fayrix that can affect their operations, performance, and system. The external environment include economy, competition, regulation, social and cultural factors. Also market size, industry trends, and consumerism would fall under industry environment. 
+## 3.2 Mission, Goals, and Objectives 
+The mission behind the development of the accessibility toolbox is to expand its reach to all users. And for the toolbox to aid all users with trouble in interacting the website. Creating a stronger and satisfied connection with all user will lead to more interaction with Fayrix and attract more clients. 
+## 3.3 Business Model 
+The business model for the accessibility toolbox is to provide features that are value to the target audience while generating revenue through various channels. Or by the connection between the users and owners to try out Fayrix services. But various channels would depend on the current goal and audience. A subscription to access premium features(advanced) would be one channel that can generate revenue. Other channels include sponsorship in promoting the cause of web accessibility or simply marketing through referral link to try out the toolbox. 
+## 3.4 Information Environment 
+Internal information environment for the system would include databases and communication channels. As well the website hosting platform, content management system for the accessibility toolbox. External information environment include user feedback and standards for the toolbox. As well user groups representing people with disabilities. The accessibility toolbox must stay-up-to-date with new technology and remain effective. 
+# 4. Business Operational Requirements 
+## 4.1 Business Processes 
+
 
