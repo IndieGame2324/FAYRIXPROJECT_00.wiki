@@ -25,5 +25,32 @@ The business model for the accessibility toolbox is to provide features that are
 Internal information environment for the system would include databases and communication channels. As well the website hosting platform, content management system for the accessibility toolbox. External information environment include user feedback and standards for the toolbox. As well user groups representing people with disabilities. The accessibility toolbox must stay-up-to-date with new technology and remain effective. 
 # 4. Business Operational Requirements 
 ## 4.1 Business Processes 
+The business process starts with the client opening up Fayrix website. From here the accessibility toolbox is either on the bottom left or top right next to the taskbar(alternative path). The goal of the toolbox is to provide the users with all features to be able to interact with the website. When clicking either toolbox it opens up all the features for each user needs. This can include color contrast, text to audio, and more. Can enable multiple features at once and the toolbox contain a feedback or report on the accessibility toolbox. Which would be the other process, involving continuous improvement and customer support. The feedback and maintenance will enable the users to feel satisfied and show the manager where it may need improvements. 
+
+### Medium wireframe demonstration: IN SEQUENTIAL ORDER
+![2023-04-27 SLIDE1](https://user-images.githubusercontent.com/80490972/235273838-7c080c32-d652-427b-b563-c0fe19fdbbb9.png)
+![2023-04-27 (1) SLIDE2](https://user-images.githubusercontent.com/80490972/235273845-1578e29f-a47e-496a-923e-c9c88700ddaa.png)
+![2023-04-27 (3) SLIDE3](https://user-images.githubusercontent.com/80490972/235273848-a57a5754-95e2-49d3-be02-921b02809915.png)
+![2023-04-27 (2) SLIDE4](https://user-images.githubusercontent.com/80490972/235273854-a9f75bf9-7f79-4698-8475-4e192d4ea28a.png)
+![2023-04-27 (4) SLIDE5](https://user-images.githubusercontent.com/80490972/235273856-5d276d8d-5a1c-498d-a9ad-922704484aca.png)
+
+## 4.2 Business Operational Policies and Rules 
+All policies and rules will be taken into account when creating the accessibility toolbox.
+1. Compliance: The website must comply with all relevant accessibility laws and guidelines per Americans with Disabilities Act(ADA) and Web Content Accessibility Guidelines(WCAG)
+2. User-feedback: Website must allow users to provide feedback on the accessibility features and report any issues they encounter. 
+3. Testing and Update: Website must undergo regular accessibility testing and regularly updated to ensure that it remains compliant with current accessibility laws and guidelines.
+4. Privacy: Must comply with all relevant privacy laws and regulations per General Data Protection Regulation(GDPR) and the California Consumer Privacy Act(CCPA).
+5. Content Policies: Should adhere to content policies, such as copyright laws and guidelines, to see all content is legally obtained and properly attributed. 
+## 4.3 Business Operational Constraints
+A constraint could be budget as we would have to allocate the funds to where it is needed most. Best to not go over budget in the new toolbox with last minute features. Another constraint is technology, we have to make sure toolbox supports all web browser for the user to use. There is legal constraints such as it must support users with disabilities or it could result in legal action. 
+## 4.4 Business Operational Modes
+Test the operation with regular maintenance to ensure it remains accessible overtime. Such as updating content or changes when the operation is conflicting with other parts of the website. Have a manual operation mode when the website is not available due to accident. Also a recovery mode if new version of the system is causing conflict and wanting to revert conditions. 
+## 4.5 Business Operational Quality
+Going over-budget may be suitable if the toolbox comes out a higher quality than before. And is best to have the highest priority done before the additional features or customization in an accessibility toolbox. See that the toolbox can be opened in all web browsers and that it follows legal constraints even if there is no extra customization. 
+## 4.6 Business Structure 
+The business owner must bear all responsibilities to the creation of the system. But the owner must work with its team and external entities to complete the product. This can create a shared responsibilities with other interaction of entities. When the owner is involved with others, they can create roles that fit their skillset. Both can share resources back and forth. 
+# 5. Preliminary Operational Concept of Proposed System 
+## 5.1 Preliminary Operational Concept 
+a) Operational policies and constraints: 
 
 
