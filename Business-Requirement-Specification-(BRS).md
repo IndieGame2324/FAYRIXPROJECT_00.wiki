@@ -52,5 +52,46 @@ The business owner must bear all responsibilities to the creation of the system.
 # 5. Preliminary Operational Concept of Proposed System 
 ## 5.1 Preliminary Operational Concept 
 a) Operational policies and constraints: 
+As a business the accessibility toolbox must provide equal access to all users, including those with disabilities. Will comply with the (WCAG) and (ADA) standards. And budget constraints, legal requirements, and technological constraints shall be considered. 
 
+b) Description of the proposed system:
+The proposed accessibility toolbox will allow business owners who want to ensure their website are accessible to all users. With features that support color blind, hearing impairment, physical impairment, and many more. As well users shall report bugs or feedback on the toolbox interface.
+
+c) Modes of System Operation: 
+The toolbox will operate in two modes: user and administrative mode. With the user mode available to all users and the administrative mode will be accessible only to authorized personnel like maintenance of the features.
+
+d) User Classes and Other Involved Personnel: 
+Several user classes include web developers, business owners, and users to test the accessibility/functions of the toolbox. Involved personnel include customer support for users and website administrators. 
+
+e) Support Environment 
+The accessibility toolbox will provide various support options to user like a support center or forum for commonly asked questions. As well with documentation.
+
+## 5.2 Preliminary Operational Scenarios 
+User will be able to open the accessibility toolbox from either paths and select the feature they wish to test out. With certain features having in depth customization. While the maintainers will be able to update features of the toolbox and be able to use the features as well. 
+
+Scenarios Include: 
+1. Open accessibility toolbox (two pathways) 
+2. Access features in the toolbox
+2.a. In depth customization for each features
+3. Close or leave feedback
+4. Turn on administrative mode
+
+The user are able to interact the toolbox through scenarios 1, 2, 2.a, and 3. While maintainers can interact with the toolbox at scenarios 1, 2, 2.a, and 4. 
+# 6. Other Preliminary Life-Cycle Concepts 
+## 6.1 Preliminary Acquisition Concept
+The system solution will be acquired via software development and defining requirements to ensure the solution meets the needs of stakeholders and especially users. Testing will be done with users to asses the functionality of the features. Also elicitation will be conducted for stakeholders, users, and owner. To be able to lay out a foundation for the system and satisfies the user/stakeholders. The design, production and verification will be approved by the owner when meeting required dates. But feedback is important from all sides for the production to run efficiently.
+## 6.2 Preliminary Deployment Concept
+The system will be deployed via website and the development team will be responsible for building the system to meet the user needs and maintaining its releases. The product owner will oversee its validation and feedback from users/stakeholders is a way to see validation as well. Once confident there could be a public release or small releases. 
+## 6.3 Preliminary Support Concept 
+After deployed, the system will be maintained and updated by the development team. The user is able to send feedback through the toolbox and here the manager can report back to its developers. Or the stakeholders can ask for changes to meet their needs.
+## 6.4 Preliminary Retirement Concept
+The product owner will notify all users of the toolbox being retired. With a 3 to 6 months notice. The product will be removed via website or disabling the website host itself.
+# 7. Project Constraints 
+The project will have weekly meetings with the product owners/stakeholders to discuss the progress. At these weekly meetings the requirements can be refined to a more concise detail. And later one unit testing can be done to see how the users react with it and their feedback. And monitor the schedule and cost. Lastly, the project will be constrained to a duration of one year. 
+# 8. Appendix
+## 8.1 Acronyms and Abbreviations
+1. WCAG: Web Content Accessibility Guidelines 
+2. ADA: Americans with Disabilities Act
+
+ 
 
