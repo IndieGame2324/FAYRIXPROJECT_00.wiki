@@ -43,4 +43,8 @@ Government/Organizations:
 The development of our prototype will require the use of Figma. Due to the easy collaboration tools and is easily exportable to different formats, is able to display interactivity within the project. But first we would have to develop a wireframe that shows its basic foundations. Then after receiving feedback from the product owner and adjusting the design, the next step can begin. Which involves refining the wireframe to be more detailed, accurate, and specific in terms of design and implementation details. After another round of feedback and simple focus groups, a prototype can be made to accurately model how the accessibility toolbox will function as a final product.
 ## User Stories 
 Gathering the user stories relies heavily on feedback. And it will be gathered primarily from the stakeholder interview, focus groups, development team, and prototyping. After performing this step, we will both refine and group the user stories into epics. User stories will be posted on Kanban project board under backlog.  
+
+# LINK TO ELICITATION NOTES: 
+
+https://github.com/IndieGame2324/FAYRIXPROJECT_00/wiki/Elicitation-Notes#sources
  
