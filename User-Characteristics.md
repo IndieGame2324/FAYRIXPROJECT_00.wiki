@@ -8,3 +8,6 @@
 ## Characteristics 
 The individuals with disabilities or impairments who need accessibility accommodations for website will be accommodated. Also the web developers who want to learn about and implement best practices will be great. As they can learn how and where to best target. Then the product manager/owner would want to ensure their websites are accessible and inclusive to all users. Another would be advocates who want to share about us or use as resource. Lastly, government and organizations with legal requirements to ensure website accessibility for all users. 
 ## Elicitation Plan 
+The plan would be to use prototyping, user story management, stakeholder interviews, business analysis, and focus groups. 
+
+### Stakeholder Interviews
