@@ -93,4 +93,37 @@ The accessibility toolbox will allow users to gain access to the features by two
 ### 1.3.2 User Characteristics 
 The individuals with disabilities or impairments who need accessibility accommodations for website will be accommodated. Also the web developers who want to learn about and implement best practices will be great. As they can learn how and where to best target. Then the product manager/owner would want to ensure their websites are accessible and inclusive to all users. Another would be advocates who want to share about us or use as resource. Lastly, government and organizations with legal requirements to ensure website accessibility for all users. These are the groups of the product that can influence the system and what is their take on it.
 ### 1.3.4 Limitations 
-a) REGULATORY POLICIES: 
+a) REGULATORY POLICIES: The accessibility toolbox must adhere to all relevant regulations and standards related to web accessibility, including the Americans with Disabilities Act (ADA), Web Content Accessibility Guidelines (WCAG), and Rehabilitation Act. 
+
+b) HARDWARE LIMITATIONS: The accessibility toolbox must be able to operate on a variety of hardware configuration, including desktop computers, laptops, tablets, and smartphones and must conform to the technical specifications of these devices. 
+
+c) INTERNFACES TO OTHER APPLICATIONS: The accessibility toolbox will need to interface with the web browsers and screen readers to ensure that it is fully accessible to all users.
+
+d) PARALLEL OPERATION: The accessibility toolbox must be able to operate in a parallel computing environment if required and must support parallel processing. 
+
+e) AUDIT FUNCTIONS: The accessibility toolbox must provide audit functions that allow administrators to monitor user activity and system performance, and generate reports.
+
+f) CONTROL FUNCTIONS: The accessibility toolbox must provide functions that allow administrators to manage user permission, configure system settings, and perform other administrative tasks. As well to update the system itself.
+
+g) HIGHER-ORDER LANGUAGE REQUIREMENTS: The accessibility toolbox must be able to support multiple languages and character sets, including non-Latin alphabets. 
+
+h) SIGNAL HANDSHAKE PROTOCOLS: The accessibility toolbox must support standard protocols such as XON-XOFF and ACK-NACK, to ensure reliable data transmission. 
+
+i) QUALITY REQUIREMENTS: The accessibility toolbox must meet high standards of quality, including reliability, availability, and maintainability, to ensure that it can provide users with a consistent and dependable service. 
+
+j) CRITICALITY OF THE APPLICATION: The accessibility toolbox may be considered critical to the success of an organization/project so it may require special measures to ensure its availability and reliability. And must perform if the website is down. 
+
+k) SAFTEY AND SECURITY CONSIDERATIONS: The accessibility toolbox must be designed with safety and security in mind, and must include features to protect against unauthorized access, data breaches, and other security threats. 
+
+l) PHYSICAL/MENTAL CONSIDERATIONS: The accessibility toolbox must take into account the physical and mental limitations of its users, and must be designed to be fully accessible to users with disabilities, including those with visual impairments, hearing impairments, and physical impairments. 
+## 1.4 Definitions 
+1. Americans with Disabilities Act (ADA): Civil rights law that prohibits discrimination against individuals with disabilities in all areas of public life. 
+2. Web Content Accessibility Guidelines (WCAG): Is an internationally established set of guidelines designed to make web content more accessible to people with various impairments and devices used for browsing websites. 
+# 2. References 
+1. 15288:2015 6.4.2 Stakeholder needs and requirements definition process
+2. [MITRE Systems Engineering Guide: Concept Development including Operational Needs Assessment](https://www.google.com/url?q=https%3A%2F%2Fwww.mitre.org%2Fsites%2Fdefault%2Ffiles%2Fpublications%2Fse-guide-book-interactive.pdf&sa=D&sntz=1&usg=AOvVaw0xcszODkLWL3diRlINOznN)
+3. [Stakeholder Needs and Requirements ](https://www.google.com/url?q=https%3A%2F%2Fwww.sebokwiki.org%2Fwiki%2FStakeholder_Needs_and_Requirements&sa=D&sntz=1&usg=AOvVaw19Nin2bB1mkaMC8diCc828)
+4. 29148-2018 Sections 7, 8, 9 and Annex B
+5. [Concept of Operations ](https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FConcept_of_operations&sa=D&sntz=1&usg=AOvVaw3bY4xnZqTE6SEIv5vivKb3)
+6. [Fayrix](https://fayrix.com/)
+# 3. Requirements 
